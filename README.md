@@ -1,7 +1,6 @@
-## Hi there 👋
-
-<!--
-**beulagarcia4-creator/beulagarcia4-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# hola, soy Beula.
+##Soy estudiante y estoy practicando una clase.
+<!-**beulagarcia4-creator/beulagarcia4-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -14,3 +13,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+🖥🚀💋
